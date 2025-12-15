@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Профіль</h2>
+<p>Вітаємо, <b>{{ user }}</b></p>
+{% set theme = request.cookies.get("theme", "light") %}
+
+<div class="{% if theme == 'dark' %}bg-dark text-light p-3{% else %}bg-light p-3{% endif %}">
+    <a href="{{ url_for('users.set_theme', mode='light') }}" class="btn btn-secondary">Light</a>
+    <a href="{{ url_for('users.set_theme', mode='dark') }}" class="btn btn-dark">Dark</a>
+
+    <table class="table mt-4">
+        <tr>
+            <th>Key</th>
+            <th>Value</th>
+        </tr>
+
+        {% for k, v in cookies.items() %}
+        <tr>
+            <td>{{ k }}</td>
+            <td>{{ v }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+
+    <a href="{{ url_for('users.logout') }}" class="btn btn-danger">Вийти</a>
+    {% endblock %}
