@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="mb-4">Резюме</h1>
+
+<img src="{{ url_for('static', filename='images/photo.png') }}"
+     alt="Фото"
+     class="img-thumbnail mb-4"
+     width="200">
+
+<section>
+    <h3>Про себе</h3>
+    <p>Студент, який вивчає веб-розробку на Python.</p>
+</section>
+
+<section>
+    <h3>Освіта</h3>
+    <p>Прикарпатський національний університет.</p>
+</section>
+
+<section>
+    <h3>Навички</h3>
+    <ul>
+        <li>Python</li>
+        <li>Flask</li>
+        <li>HTML, CSS</li>
+    </ul>
+</section>
+
+<section>
+    <h3>Технології</h3>
+    <p>Flask, Bootstrap, Git</p>
+</section>
+
+<section>
+    <h3>Досвід / Проєкти</h3>
+    <p>Навчальні лабораторні роботи з Flask.</p>
+</section>
+{% endblock %}
