@@ -1,19 +1,16 @@
 {% extends "base.html" %}
+{% from "macros/render_field.html" import render_field %}
+
 {% block content %}
-<h2>Вхід</h2>
+<h2>Login</h2>
 
-<form method="post">
-  <div class="mb-3">
-    <label>Username</label>
-    <input name="username" class="form-control">
-  </div>
+<form method="post" novalidate>
+  {{ form.csrf_token }}
 
-  <div class="mb-3">
-    <label>Пароль</label>
-    <input type="password" name="password" class="form-control">
-  </div>
+  {{ render_field(form.username) }}
+  {{ render_field(form.password) }}
+  {{ render_field(form.remember) }}
 
-  <button class="btn btn-primary">Увійти</button>
+  <button class="btn btn-success">Login</button>
 </form>
 {% endblock %}
-+

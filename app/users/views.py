@@ -1,5 +1,6 @@
 from flask import render_template, request, redirect, url_for, flash, session, make_response
 from app.users import users_bp
+from app.forms import LoginForm
 
 @users_bp.route("/hi/<name>")
 def greetings(name):
@@ -13,20 +14,22 @@ def admin():
 
 @users_bp.route("/login", methods=["GET", "POST"])
 def login():
-    if request.method == "POST":
-        username = request.form.get("username")
-        password = request.form.get("password")
+    form = LoginForm()
 
-        # Заглушка для автентифікації
-        if username == "admin" and password == "1234":
-            session["user"] = username
-            flash("Вхід виконано успішно", "success")
+    if form.validate_on_submit():
+        if form.username.data == "admin" and form.password.data == "1234":
+            session["user"] = form.username.data
+            session["last_form"] = form.data
+            flash(
+                f"Вхід успішний. Remember: {form.remember.data}",
+                "success"
+            )
             return redirect(url_for("users.profile"))
-        else:
-            flash("Невірний логін або пароль", "danger")
-            return redirect(url_for("users.login"))
 
-    return render_template("users/login.html", title="Login")
+        flash("Невірні дані", "danger")
+        return redirect(url_for("users.login"))
+
+    return render_template("users/login.html", title="Login", form=form)
 
 @users_bp.route("/profile")
 def profile():
