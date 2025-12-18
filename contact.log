@@ -78,3 +78,31 @@ werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'users.
 2025-12-18 21:23:11,728 127.0.0.1 - - [18/Dec/2025 21:23:11] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
 2025-12-18 21:23:29,372 127.0.0.1 - - [18/Dec/2025 21:23:29] "GET /users/users HTTP/1.1" 200 -
 2025-12-18 21:23:29,681 127.0.0.1 - - [18/Dec/2025 21:23:29] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:01:44,456 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 22:01:44,456 [33mPress CTRL+C to quit[0m
+2025-12-18 22:01:51,232 127.0.0.1 - - [18/Dec/2025 22:01:51] "GET / HTTP/1.1" 200 -
+2025-12-18 22:01:51,515 127.0.0.1 - - [18/Dec/2025 22:01:51] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:01:51,539 127.0.0.1 - - [18/Dec/2025 22:01:51] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
+2025-12-18 22:01:53,735 127.0.0.1 - - [18/Dec/2025 22:01:53] "GET /users/login HTTP/1.1" 200 -
+2025-12-18 22:01:54,046 127.0.0.1 - - [18/Dec/2025 22:01:54] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:01:57,761 127.0.0.1 - - [18/Dec/2025 22:01:57] "GET /users/register HTTP/1.1" 200 -
+2025-12-18 22:01:58,083 127.0.0.1 - - [18/Dec/2025 22:01:58] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:02:01,407 127.0.0.1 - - [18/Dec/2025 22:02:01] "GET /users/login HTTP/1.1" 200 -
+2025-12-18 22:02:01,718 127.0.0.1 - - [18/Dec/2025 22:02:01] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:02:07,110 127.0.0.1 - - [18/Dec/2025 22:02:07] "[32mPOST /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:02:07,417 127.0.0.1 - - [18/Dec/2025 22:02:07] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:02:07,685 127.0.0.1 - - [18/Dec/2025 22:02:07] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:02:12,290 127.0.0.1 - - [18/Dec/2025 22:02:12] "GET /users/users HTTP/1.1" 200 -
+2025-12-18 22:02:12,611 127.0.0.1 - - [18/Dec/2025 22:02:12] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:18:43,452 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 22:18:43,452 [33mPress CTRL+C to quit[0m
+2025-12-18 22:18:49,359 127.0.0.1 - - [18/Dec/2025 22:18:49] "GET / HTTP/1.1" 200 -
+2025-12-18 22:18:49,634 127.0.0.1 - - [18/Dec/2025 22:18:49] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:18:49,686 127.0.0.1 - - [18/Dec/2025 22:18:49] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
+2025-12-18 22:18:50,906 127.0.0.1 - - [18/Dec/2025 22:18:50] "GET /users/login HTTP/1.1" 200 -
+2025-12-18 22:18:51,207 127.0.0.1 - - [18/Dec/2025 22:18:51] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:18:57,662 127.0.0.1 - - [18/Dec/2025 22:18:57] "[32mPOST /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:18:57,666 127.0.0.1 - - [18/Dec/2025 22:18:57] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:18:57,729 127.0.0.1 - - [18/Dec/2025 22:18:57] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -

@@ -36,26 +36,6 @@ def register():
         return redirect(url_for("users.login"))
     return render_template("users/register.html", form=form, title="Register")
 
-# @users_bp.route("/login", methods=["GET", "POST"])
-# def login():
-#     from app.forms import LoginForm
-#     form = LoginForm()
-
-#     if form.validate_on_submit():
-#         if form.username.data == "admin" and form.password.data == "1234":
-#             session["user"] = form.username.data
-#             session["last_form"] = form.data
-#             flash(
-#                 f"Вхід успішний. Remember: {form.remember.data}",
-#                 "success"
-#             )
-#             return redirect(url_for("users.profile"))
-
-#         flash("Невірні дані", "danger")
-#         return redirect(url_for("users.login"))
-
-#     return render_template("users/login.html", title="Login", form=form)
-
 @users_bp.route("/login", methods=["GET", "POST"])
 def login():
     from app.forms import LoginForm
