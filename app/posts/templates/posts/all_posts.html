@@ -1,26 +1,48 @@
 {% extends "base.html" %}
+
+{% block css %}
+<link rel="stylesheet" href="{{ url_for('posts.static', filename='css/posts.css') }}">
+{% endblock %}
+
 {% block content %}
 
 <div class="d-flex justify-content-between align-items-center mb-3">
-  <h2>All posts</h2>
-  <a class="btn btn-primary" href="{{ url_for('posts.create') }}">Create post</a>
+  <h2>Posts</h2>
+  <a class="btn btn-primary" href="{{ url_for('posts.create') }}">Add Post</a>
 </div>
 
-{% if posts %}
-  <div class="list-group">
-    {% for p in posts %}
-      <a class="list-group-item list-group-item-action"
-         href="{{ url_for('posts.detail', id=p.id) }}">
-        <div class="d-flex w-100 justify-content-between">
-          <h5 class="mb-1">{{ p.title }}</h5>
-          <small class="text-muted">{{ p.created_at }}</small>
+<div class="posts-grid">
+  {% for post in posts %}
+    <div class="post-card">
+      <img class="post-img" src="{{ url_for('posts.static', filename='img/default.jpg') }}" alt="default">
+
+      <div class="post-body">
+        <div class="post-meta">
+          <span class="badge bg-secondary">
+            {{ post.category|default('other', true) }}
+          </span>
+
+          <small class="text-muted">
+            {% if post.created_at is defined %}
+              {{ post.created_at }}
+            {% else %}
+              {{ post.posted }}
+            {% endif %}
+          </small>
         </div>
-        <p class="mb-1">{{ p.content[:180] }}{% if p.content|length > 180 %}...{% endif %}</p>
-      </a>
-    {% endfor %}
-  </div>
-{% else %}
-  <p>Поки що постів немає.</p>
-{% endif %}
+
+        <h5 class="post-title">{{ post.title }}</h5>
+
+        <p class="post-text">
+          {{ post.content[:100] }}{% if post.content|length > 100 %}...{% endif %}
+        </p>
+
+        <a class="btn btn-outline-primary btn-sm" href="{{ url_for('posts.detail', id=post.id) }}">
+          View
+        </a>
+      </div>
+    </div>
+  {% endfor %}
+</div>
 
 {% endblock %}

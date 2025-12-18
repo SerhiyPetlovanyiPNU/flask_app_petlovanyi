@@ -88,3 +88,18 @@ jinja2.exceptions.UndefinedError: 'form' is undefined
 2025-12-18 13:01:21,019 127.0.0.1 - - [18/Dec/2025 13:01:21] "[32mPOST /post/3/delete HTTP/1.1[0m" 302 -
 2025-12-18 13:01:21,327 127.0.0.1 - - [18/Dec/2025 13:01:21] "GET /post HTTP/1.1" 200 -
 2025-12-18 13:01:21,655 127.0.0.1 - - [18/Dec/2025 13:01:21] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:07:41,152 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 13:07:41,153 [33mPress CTRL+C to quit[0m
+2025-12-18 13:07:49,936 127.0.0.1 - - [18/Dec/2025 13:07:49] "GET /post HTTP/1.1" 200 -
+2025-12-18 13:07:49,968 127.0.0.1 - - [18/Dec/2025 13:07:49] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:07:50,191 127.0.0.1 - - [18/Dec/2025 13:07:50] "GET /post/static/css/posts.css HTTP/1.1" 200 -
+2025-12-18 13:07:50,254 127.0.0.1 - - [18/Dec/2025 13:07:50] "GET /post/static/img/default.jpg HTTP/1.1" 200 -
+2025-12-18 13:07:54,027 127.0.0.1 - - [18/Dec/2025 13:07:54] "GET /post/2 HTTP/1.1" 200 -
+2025-12-18 13:07:54,086 127.0.0.1 - - [18/Dec/2025 13:07:54] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:07:55,455 127.0.0.1 - - [18/Dec/2025 13:07:55] "GET /post HTTP/1.1" 200 -
+2025-12-18 13:07:55,759 127.0.0.1 - - [18/Dec/2025 13:07:55] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:07:55,775 127.0.0.1 - - [18/Dec/2025 13:07:55] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 13:07:55,775 127.0.0.1 - - [18/Dec/2025 13:07:55] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 13:07:58,427 127.0.0.1 - - [18/Dec/2025 13:07:58] "GET /post/1 HTTP/1.1" 200 -
+2025-12-18 13:07:58,472 127.0.0.1 - - [18/Dec/2025 13:07:58] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
