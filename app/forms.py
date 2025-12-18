@@ -5,6 +5,7 @@ from wtforms import (
 )
 from wtforms.validators import DataRequired, Email, Length, Regexp
 
+
 class ContactForm(FlaskForm):
     name = StringField(
         "Name",
@@ -47,3 +48,9 @@ class LoginForm(FlaskForm):
     )
 
     remember = BooleanField("Remember me")
+
+
+
+class PostForm(FlaskForm):
+    title = StringField("Title", validators=[DataRequired(), Length(min=3, max=200)])
+    content = TextAreaField("Content", validators=[DataRequired(), Length(min=5)])

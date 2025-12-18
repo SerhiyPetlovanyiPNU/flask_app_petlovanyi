@@ -1,177 +1,4 @@
-2025-12-16 13:58:34,115 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2025-12-16 13:58:34,115 [33mPress CTRL+C to quit[0m
-2025-12-16 13:58:34,116  * Restarting with stat
-2025-12-16 13:58:34,299  * Debugger is active!
-2025-12-16 13:58:34,301  * Debugger PIN: 696-765-195
-2025-12-16 13:58:49,866 127.0.0.1 - - [16/Dec/2025 13:58:49] "GET / HTTP/1.1" 200 -
-2025-12-16 13:58:49,899 127.0.0.1 - - [16/Dec/2025 13:58:49] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 13:58:50,126 127.0.0.1 - - [16/Dec/2025 13:58:50] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-16 13:59:11,033 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2025-12-16 13:59:11,039 [33mPress CTRL+C to quit[0m
-2025-12-16 13:59:11,040  * Restarting with stat
-2025-12-16 13:59:11,222  * Debugger is active!
-2025-12-16 13:59:11,224  * Debugger PIN: 696-765-195
-2025-12-16 13:59:17,221 127.0.0.1 - - [16/Dec/2025 13:59:17] "GET / HTTP/1.1" 200 -
-2025-12-16 13:59:17,254 127.0.0.1 - - [16/Dec/2025 13:59:17] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 13:59:17,480 127.0.0.1 - - [16/Dec/2025 13:59:17] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-16 13:59:20,187 127.0.0.1 - - [16/Dec/2025 13:59:20] "[35m[1mGET /contacts HTTP/1.1[0m" 500 -
-2025-12-16 13:59:20,219 127.0.0.1 - - [16/Dec/2025 13:59:20] "GET /contacts?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
-2025-12-16 13:59:20,449 127.0.0.1 - - [16/Dec/2025 13:59:20] "GET /contacts?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
-2025-12-16 13:59:20,507 127.0.0.1 - - [16/Dec/2025 13:59:20] "GET /contacts?__debugger__=yes&cmd=resource&f=console.png&s=WNbqffjkCiy3Yh7Tdaxm HTTP/1.1" 200 -
-2025-12-16 13:59:20,773 127.0.0.1 - - [16/Dec/2025 13:59:20] "GET /contacts?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
-2025-12-16 14:01:33,438  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:01:33,462  * Restarting with stat
-2025-12-16 14:02:39,047 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2025-12-16 14:02:39,047 [33mPress CTRL+C to quit[0m
-2025-12-16 14:02:39,048  * Restarting with stat
-2025-12-16 14:02:39,237  * Debugger is active!
-2025-12-16 14:02:39,239  * Debugger PIN: 696-765-195
-2025-12-16 14:02:45,504 127.0.0.1 - - [16/Dec/2025 14:02:45] "[33mGET /contacts HTTP/1.1[0m" 404 -
-2025-12-16 14:02:48,118 127.0.0.1 - - [16/Dec/2025 14:02:48] "[33mGET /contacts HTTP/1.1[0m" 404 -
-2025-12-16 14:02:54,984 127.0.0.1 - - [16/Dec/2025 14:02:54] "[35m[1mGET /contact HTTP/1.1[0m" 500 -
-2025-12-16 14:02:55,297 127.0.0.1 - - [16/Dec/2025 14:02:55] "GET /contact?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
-2025-12-16 14:02:55,298 127.0.0.1 - - [16/Dec/2025 14:02:55] "GET /contact?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
-2025-12-16 14:02:55,607 127.0.0.1 - - [16/Dec/2025 14:02:55] "GET /contact?__debugger__=yes&cmd=resource&f=console.png&s=wUEldnVyoVPjiUHlGDgd HTTP/1.1" 200 -
-2025-12-16 14:02:55,877 127.0.0.1 - - [16/Dec/2025 14:02:55] "GET /contact?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
-2025-12-16 14:03:02,464  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:03:02,486  * Restarting with stat
-2025-12-16 14:03:02,678  * Debugger is active!
-2025-12-16 14:03:02,680  * Debugger PIN: 696-765-195
-2025-12-16 14:03:03,705  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:03:03,726  * Restarting with stat
-2025-12-16 14:03:03,909  * Debugger is active!
-2025-12-16 14:03:03,911  * Debugger PIN: 696-765-195
-2025-12-16 14:03:04,938  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:03:04,961  * Restarting with stat
-2025-12-16 14:03:05,147  * Debugger is active!
-2025-12-16 14:03:05,149  * Debugger PIN: 696-765-195
-2025-12-16 14:03:07,180  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:03:07,203  * Restarting with stat
-2025-12-16 14:03:07,386  * Debugger is active!
-2025-12-16 14:03:07,388  * Debugger PIN: 696-765-195
-2025-12-16 14:03:12,978 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2025-12-16 14:03:12,978 [33mPress CTRL+C to quit[0m
-2025-12-16 14:03:12,979  * Restarting with stat
-2025-12-16 14:03:13,165  * Debugger is active!
-2025-12-16 14:03:13,167  * Debugger PIN: 696-765-195
-2025-12-16 14:03:20,614 127.0.0.1 - - [16/Dec/2025 14:03:20] "[35m[1mGET /contacts HTTP/1.1[0m" 500 -
-2025-12-16 14:03:20,646 127.0.0.1 - - [16/Dec/2025 14:03:20] "[36mGET /contacts?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
-2025-12-16 14:03:20,804 127.0.0.1 - - [16/Dec/2025 14:03:20] "[36mGET /contacts?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
-2025-12-16 14:03:21,117 127.0.0.1 - - [16/Dec/2025 14:03:21] "GET /contacts?__debugger__=yes&cmd=resource&f=console.png&s=zpoMgZLc9FxJyWwQ1Hvy HTTP/1.1" 200 -
-2025-12-16 14:03:21,383 127.0.0.1 - - [16/Dec/2025 14:03:21] "[36mGET /contacts?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
-2025-12-16 14:04:09,699  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:04:09,722  * Restarting with stat
-2025-12-16 14:04:09,904  * Debugger is active!
-2025-12-16 14:04:09,906  * Debugger PIN: 696-765-195
-2025-12-16 14:04:21,024  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:04:21,046  * Restarting with stat
-2025-12-16 14:04:21,234  * Debugger is active!
-2025-12-16 14:04:21,236  * Debugger PIN: 696-765-195
-2025-12-16 14:04:24,283  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:04:24,306  * Restarting with stat
-2025-12-16 14:04:24,494  * Debugger is active!
-2025-12-16 14:04:24,495  * Debugger PIN: 696-765-195
-2025-12-16 14:04:33,590  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:04:33,613  * Restarting with stat
-2025-12-16 14:04:33,802  * Debugger is active!
-2025-12-16 14:04:33,803  * Debugger PIN: 696-765-195
-2025-12-16 14:04:37,850  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:04:37,873  * Restarting with stat
-2025-12-16 14:04:38,063  * Debugger is active!
-2025-12-16 14:04:38,065  * Debugger PIN: 696-765-195
-2025-12-16 14:04:45,134  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:04:45,158  * Restarting with stat
-2025-12-16 14:04:45,345  * Debugger is active!
-2025-12-16 14:04:45,347  * Debugger PIN: 696-765-195
-2025-12-16 14:05:25,086 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2025-12-16 14:05:25,086 [33mPress CTRL+C to quit[0m
-2025-12-16 14:05:25,087  * Restarting with stat
-2025-12-16 14:05:25,270  * Debugger is active!
-2025-12-16 14:05:25,272  * Debugger PIN: 696-765-195
-2025-12-16 14:05:28,965 127.0.0.1 - - [16/Dec/2025 14:05:28] "[32mGET /contacts HTTP/1.1[0m" 302 -
-2025-12-16 14:05:28,972 127.0.0.1 - - [16/Dec/2025 14:05:28] "[35m[1mGET /contact HTTP/1.1[0m" 500 -
-2025-12-16 14:05:29,241 127.0.0.1 - - [16/Dec/2025 14:05:29] "[36mGET /contact?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
-2025-12-16 14:05:29,293 127.0.0.1 - - [16/Dec/2025 14:05:29] "[36mGET /contact?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
-2025-12-16 14:05:29,604 127.0.0.1 - - [16/Dec/2025 14:05:29] "GET /contact?__debugger__=yes&cmd=resource&f=console.png&s=Bm4I4ziIhTcZTXxk0WuQ HTTP/1.1" 200 -
-2025-12-16 14:05:39,397  * Detected change in 'C:\\Projects\\labs\\flask_app_petlovanyi\\app\\views.py', reloading
-2025-12-16 14:05:39,425  * Restarting with stat
-2025-12-16 14:05:39,610  * Debugger is active!
-2025-12-16 14:05:39,612  * Debugger PIN: 696-765-195
-2025-12-16 14:05:45,177 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2025-12-16 14:05:45,177 [33mPress CTRL+C to quit[0m
-2025-12-16 14:05:45,178  * Restarting with stat
-2025-12-16 14:05:45,364  * Debugger is active!
-2025-12-16 14:05:45,366  * Debugger PIN: 696-765-195
-2025-12-16 14:05:49,125 127.0.0.1 - - [16/Dec/2025 14:05:49] "GET /contact HTTP/1.1" 200 -
-2025-12-16 14:05:49,155 127.0.0.1 - - [16/Dec/2025 14:05:49] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 14:06:04,003 127.0.0.1 - - [16/Dec/2025 14:06:04] "[35m[1mPOST /contact HTTP/1.1[0m" 500 -
-2025-12-16 14:06:04,302 127.0.0.1 - - [16/Dec/2025 14:06:04] "[36mGET /contact?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
-2025-12-16 14:06:04,317 127.0.0.1 - - [16/Dec/2025 14:06:04] "[36mGET /contact?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
-2025-12-16 14:06:04,632 127.0.0.1 - - [16/Dec/2025 14:06:04] "GET /contact?__debugger__=yes&cmd=resource&f=console.png&s=rL6VIiKOQOPPR6Pilioh HTTP/1.1" 200 -
-2025-12-16 14:06:04,901 127.0.0.1 - - [16/Dec/2025 14:06:04] "[36mGET /contact?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
-2025-12-16 14:08:09,346 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:5000
-2025-12-16 14:08:09,346 [33mPress CTRL+C to quit[0m
-2025-12-16 14:08:09,347  * Restarting with stat
-2025-12-16 14:08:09,535  * Debugger is active!
-2025-12-16 14:08:09,537  * Debugger PIN: 696-765-195
-2025-12-16 14:08:19,129 127.0.0.1 - - [16/Dec/2025 14:08:19] "[32mGET /contacts HTTP/1.1[0m" 302 -
-2025-12-16 14:08:19,144 127.0.0.1 - - [16/Dec/2025 14:08:19] "GET /contact HTTP/1.1" 200 -
-2025-12-16 14:08:19,415 127.0.0.1 - - [16/Dec/2025 14:08:19] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 14:08:26,951 127.0.0.1 - - [16/Dec/2025 14:08:26] "POST /contact HTTP/1.1" 200 -
-2025-12-16 14:08:26,961 127.0.0.1 - - [16/Dec/2025 14:08:26] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 14:08:41,572 127.0.0.1 - - [16/Dec/2025 14:08:41] "POST /contact HTTP/1.1" 200 -
-2025-12-16 14:08:41,875 127.0.0.1 - - [16/Dec/2025 14:08:41] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 14:08:48,294 127.0.0.1 - - [16/Dec/2025 14:08:48] "[32mPOST /contact HTTP/1.1[0m" 302 -
-2025-12-16 14:08:48,298 127.0.0.1 - - [16/Dec/2025 14:08:48] "GET /contact HTTP/1.1" 200 -
-2025-12-16 14:08:48,562 127.0.0.1 - - [16/Dec/2025 14:08:48] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 14:09:24,333 127.0.0.1 - - [16/Dec/2025 14:09:24] "GET /users/login HTTP/1.1" 200 -
-2025-12-16 14:09:24,393 127.0.0.1 - - [16/Dec/2025 14:09:24] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 14:09:31,454 127.0.0.1 - - [16/Dec/2025 14:09:31] "[32mPOST /users/login HTTP/1.1[0m" 302 -
-2025-12-16 14:09:31,762 127.0.0.1 - - [16/Dec/2025 14:09:31] "GET /users/profile HTTP/1.1" 200 -
-2025-12-16 14:09:32,087 127.0.0.1 - - [16/Dec/2025 14:09:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-16 14:09:52,741 127.0.0.1 - - [16/Dec/2025 14:09:52] "[32mGET /users/logout HTTP/1.1[0m" 302 -
-2025-12-16 14:09:53,046 127.0.0.1 - - [16/Dec/2025 14:09:53] "GET /users/login HTTP/1.1" 200 -
-2025-12-16 14:09:53,359 127.0.0.1 - - [16/Dec/2025 14:09:53] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 11:44:52,572 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:8080
-2025-12-18 11:44:52,578 [33mPress CTRL+C to quit[0m
-2025-12-18 11:45:09,877 127.0.0.1 - - [18/Dec/2025 11:45:09] "GET / HTTP/1.1" 200 -
-2025-12-18 11:45:10,229 127.0.0.1 - - [18/Dec/2025 11:45:10] "GET /static/images/photo.png HTTP/1.1" 200 -
-2025-12-18 11:45:10,229 127.0.0.1 - - [18/Dec/2025 11:45:10] "GET /static/css/styles.css HTTP/1.1" 200 -
-2025-12-18 11:45:10,455 127.0.0.1 - - [18/Dec/2025 11:45:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
-2025-12-18 11:45:15,312 127.0.0.1 - - [18/Dec/2025 11:45:15] "[33mGET /fsdfsdf HTTP/1.1[0m" 404 -
-2025-12-18 11:45:15,621 127.0.0.1 - - [18/Dec/2025 11:45:15] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 12:17:34,965 127.0.0.1 - - [18/Dec/2025 12:17:34] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 12:17:35,015 127.0.0.1 - - [18/Dec/2025 12:17:35] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 12:22:19,664 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:8080
-2025-12-18 12:22:19,665 [33mPress CTRL+C to quit[0m
-2025-12-18 12:22:28,554 127.0.0.1 - - [18/Dec/2025 12:22:28] "GET /resume HTTP/1.1" 200 -
-2025-12-18 12:22:28,651 127.0.0.1 - - [18/Dec/2025 12:22:28] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 12:22:28,814 127.0.0.1 - - [18/Dec/2025 12:22:28] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-18 12:22:30,269 Exception on /posts/ [GET]
-Traceback (most recent call last):
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
-    self.dialect.do_execute(
-    ~~~~~~~~~~~~~~~~~~~~~~~^
-        cursor, str_statement, effective_parameters, context
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
-    cursor.execute(statement, parameters)
-    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-sqlite3.OperationalError: no such table: posts
-
-The above exception was the direct cause of the following exception:
-
+2025-12-18 12:52:37,507 Exception on /post [GET]
 Traceback (most recent call last):
   File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
     response = self.full_dispatch_request()
@@ -182,221 +9,49 @@ Traceback (most recent call last):
   File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
     return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "C:\Projects\labs\flask_app_petlovanyi\app\posts\views.py", line 8, in index
-    posts = Post.query.order_by(Post.created_at.desc()).all()
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2704, in all
-    return self._iter().all()  # type: ignore
-           ~~~~~~~~~~^^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2857, in _iter
-    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
-                                                  ~~~~~~~~~~~~~~~~~~~~^
-        statement,
-        ^^^^^^^^^^
-        params,
-        ^^^^^^^
-        execution_options={"_sa_orm_load_options": self.load_options},
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
-    return self._execute_internal(
-           ~~~~~~~~~~~~~~~~~~~~~~^
-        statement,
-        ^^^^^^^^^^
-    ...<4 lines>...
-        _add_event=_add_event,
-        ^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
-    result: Result[Any] = compile_state_cls.orm_execute_statement(
-                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-        self,
-        ^^^^^
-    ...<4 lines>...
-        conn,
-        ^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
-    result = conn.execute(
-        statement, params or {}, execution_options=execution_options
-    )
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
-    return meth(
-        self,
-        distilled_parameters,
-        execution_options or NO_OPTIONS,
-    )
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
-    return connection._execute_clauseelement(
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-        self, distilled_params, execution_options
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
-    ret = self._execute_context(
-        dialect,
-    ...<8 lines>...
-        cache_hit=cache_hit,
-    )
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
-    return self._exec_single_context(
-           ~~~~~~~~~~~~~~~~~~~~~~~~~^
-        dialect, context, statement, parameters
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
-    self._handle_dbapi_exception(
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-        e, str_statement, effective_parameters, cursor, context
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
-    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
-    self.dialect.do_execute(
-    ~~~~~~~~~~~~~~~~~~~~~~~^
-        cursor, str_statement, effective_parameters, context
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
-    cursor.execute(statement, parameters)
-    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: posts
-[SQL: SELECT posts.id AS posts_id, posts.title AS posts_title, posts.content AS posts_content, posts.created_at AS posts_created_at 
-FROM posts ORDER BY posts.created_at DESC]
-(Background on this error at: https://sqlalche.me/e/20/e3q8)
-2025-12-18 12:22:30,306 127.0.0.1 - - [18/Dec/2025 12:22:30] "[35m[1mGET /posts/ HTTP/1.1[0m" 500 -
-2025-12-18 12:22:56,650 127.0.0.1 - - [18/Dec/2025 12:22:56] "GET /posts/create HTTP/1.1" 200 -
-2025-12-18 12:22:56,954 127.0.0.1 - - [18/Dec/2025 12:22:56] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 12:23:05,377 Exception on /posts/ [GET]
-Traceback (most recent call last):
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
-    self.dialect.do_execute(
-    ~~~~~~~~~~~~~~~~~~~~~~~^
-        cursor, str_statement, effective_parameters, context
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
-    cursor.execute(statement, parameters)
-    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-sqlite3.OperationalError: no such table: posts
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
-    response = self.full_dispatch_request()
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
-    rv = self.handle_user_exception(e)
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
-    rv = self.dispatch_request()
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
-    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "C:\Projects\labs\flask_app_petlovanyi\app\posts\views.py", line 8, in index
-    posts = Post.query.order_by(Post.created_at.desc()).all()
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2704, in all
-    return self._iter().all()  # type: ignore
-           ~~~~~~~~~~^^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\query.py", line 2857, in _iter
-    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
-                                                  ~~~~~~~~~~~~~~~~~~~~^
-        statement,
-        ^^^^^^^^^^
-        params,
-        ^^^^^^^
-        execution_options={"_sa_orm_load_options": self.load_options},
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
-    return self._execute_internal(
-           ~~~~~~~~~~~~~~~~~~~~~~^
-        statement,
-        ^^^^^^^^^^
-    ...<4 lines>...
-        _add_event=_add_event,
-        ^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
-    result: Result[Any] = compile_state_cls.orm_execute_statement(
-                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-        self,
-        ^^^^^
-    ...<4 lines>...
-        conn,
-        ^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
-    result = conn.execute(
-        statement, params or {}, execution_options=execution_options
-    )
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
-    return meth(
-        self,
-        distilled_parameters,
-        execution_options or NO_OPTIONS,
-    )
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
-    return connection._execute_clauseelement(
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-        self, distilled_params, execution_options
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
-    ret = self._execute_context(
-        dialect,
-    ...<8 lines>...
-        cache_hit=cache_hit,
-    )
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
-    return self._exec_single_context(
-           ~~~~~~~~~~~~~~~~~~~~~~~~~^
-        dialect, context, statement, parameters
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
-    self._handle_dbapi_exception(
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
-        e, str_statement, effective_parameters, cursor, context
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
-    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
-    self.dialect.do_execute(
-    ~~~~~~~~~~~~~~~~~~~~~~~^
-        cursor, str_statement, effective_parameters, context
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
-    cursor.execute(statement, parameters)
-    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
-sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: posts
-[SQL: SELECT posts.id AS posts_id, posts.title AS posts_title, posts.content AS posts_content, posts.created_at AS posts_created_at 
-FROM posts ORDER BY posts.created_at DESC]
-(Background on this error at: https://sqlalche.me/e/20/e3q8)
-2025-12-18 12:23:05,381 127.0.0.1 - - [18/Dec/2025 12:23:05] "[35m[1mGET /posts/ HTTP/1.1[0m" 500 -
-2025-12-18 12:28:14,103 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+  File "C:\Projects\labs\flask_app_petlovanyi\app\posts\views.py", line 37, in index
+    return render_template("posts/all_posts.html", title="All posts", posts=posts)
+  File "C:\Projects\labs\.venv\Lib\site-packages\flask\templating.py", line 150, in render_template
+    return _render(app, template, context)
+  File "C:\Projects\labs\.venv\Lib\site-packages\flask\templating.py", line 131, in _render
+    rv = template.render(context)
+  File "C:\Projects\labs\.venv\Lib\site-packages\jinja2\environment.py", line 1295, in render
+    self.environment.handle_exception()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Projects\labs\.venv\Lib\site-packages\jinja2\environment.py", line 942, in handle_exception
+    raise rewrite_traceback_stack(source=source)
+  File "C:\Projects\labs\flask_app_petlovanyi\app\posts\templates\posts\all_posts.html", line 2, in top-level template code
+    {% from "macros/render_field.html" import render_field %}
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\labs\flask_app_petlovanyi\app\templates\base.html", line 33, in top-level template code
+    {% block content %}{% endblock %}
+    ^^^^^^^^^^^^^^^^^
+  File "C:\Projects\labs\flask_app_petlovanyi\app\posts\templates\posts\all_posts.html", line 8, in block 'content'
+    {{ form.csrf_token }}
+  File "C:\Projects\labs\.venv\Lib\site-packages\jinja2\environment.py", line 490, in getattr
+    return getattr(obj, attribute)
+jinja2.exceptions.UndefinedError: 'form' is undefined
+2025-12-18 12:52:37,509 127.0.0.1 - - [18/Dec/2025 12:52:37] "[35m[1mGET /post HTTP/1.1[0m" 500 -
+2025-12-18 12:54:37,820 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on http://127.0.0.1:8080
-2025-12-18 12:28:14,103 [33mPress CTRL+C to quit[0m
-2025-12-18 12:28:20,614 127.0.0.1 - - [18/Dec/2025 12:28:20] "GET /posts/ HTTP/1.1" 200 -
-2025-12-18 12:28:20,644 127.0.0.1 - - [18/Dec/2025 12:28:20] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 12:28:34,272 127.0.0.1 - - [18/Dec/2025 12:28:34] "GET /posts/create HTTP/1.1" 200 -
-2025-12-18 12:28:34,575 127.0.0.1 - - [18/Dec/2025 12:28:34] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 12:28:42,431 127.0.0.1 - - [18/Dec/2025 12:28:42] "[32mPOST /posts/create HTTP/1.1[0m" 302 -
-2025-12-18 12:28:42,434 127.0.0.1 - - [18/Dec/2025 12:28:42] "GET /posts/ HTTP/1.1" 200 -
-2025-12-18 12:28:42,666 127.0.0.1 - - [18/Dec/2025 12:28:42] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:54:37,820 [33mPress CTRL+C to quit[0m
+2025-12-18 12:54:40,208 127.0.0.1 - - [18/Dec/2025 12:54:40] "GET /post HTTP/1.1" 200 -
+2025-12-18 12:54:40,240 127.0.0.1 - - [18/Dec/2025 12:54:40] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:54:42,064 127.0.0.1 - - [18/Dec/2025 12:54:42] "GET /post/create HTTP/1.1" 200 -
+2025-12-18 12:54:42,377 127.0.0.1 - - [18/Dec/2025 12:54:42] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:54:46,838 127.0.0.1 - - [18/Dec/2025 12:54:46] "[32mPOST /post/create HTTP/1.1[0m" 302 -
+2025-12-18 12:54:46,842 127.0.0.1 - - [18/Dec/2025 12:54:46] "GET /post HTTP/1.1" 200 -
+2025-12-18 12:54:47,087 127.0.0.1 - - [18/Dec/2025 12:54:47] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:54:58,371 127.0.0.1 - - [18/Dec/2025 12:54:58] "GET /post/create HTTP/1.1" 200 -
+2025-12-18 12:54:58,450 127.0.0.1 - - [18/Dec/2025 12:54:58] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:54:59,350 127.0.0.1 - - [18/Dec/2025 12:54:59] "POST /post/create HTTP/1.1" 200 -
+2025-12-18 12:54:59,659 127.0.0.1 - - [18/Dec/2025 12:54:59] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:55:07,964 127.0.0.1 - - [18/Dec/2025 12:55:07] "GET /post HTTP/1.1" 200 -
+2025-12-18 12:55:08,044 127.0.0.1 - - [18/Dec/2025 12:55:08] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:55:16,836 127.0.0.1 - - [18/Dec/2025 12:55:16] "GET /post/1/update HTTP/1.1" 200 -
+2025-12-18 12:55:17,144 127.0.0.1 - - [18/Dec/2025 12:55:17] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:55:32,487 127.0.0.1 - - [18/Dec/2025 12:55:32] "[32mPOST /post/1/update HTTP/1.1[0m" 302 -
+2025-12-18 12:55:32,491 127.0.0.1 - - [18/Dec/2025 12:55:32] "GET /post/1 HTTP/1.1" 200 -
+2025-12-18 12:55:32,729 127.0.0.1 - - [18/Dec/2025 12:55:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:55:37,057 127.0.0.1 - - [18/Dec/2025 12:55:37] "GET /post HTTP/1.1" 200 -
+2025-12-18 12:55:37,118 127.0.0.1 - - [18/Dec/2025 12:55:37] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
