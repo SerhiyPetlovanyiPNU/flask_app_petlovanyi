@@ -103,3 +103,31 @@ jinja2.exceptions.UndefinedError: 'form' is undefined
 2025-12-18 13:07:55,775 127.0.0.1 - - [18/Dec/2025 13:07:55] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
 2025-12-18 13:07:58,427 127.0.0.1 - - [18/Dec/2025 13:07:58] "GET /post/1 HTTP/1.1" 200 -
 2025-12-18 13:07:58,472 127.0.0.1 - - [18/Dec/2025 13:07:58] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 15:48:43,383 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 15:48:43,384 [33mPress CTRL+C to quit[0m
+2025-12-18 15:48:47,656 127.0.0.1 - - [18/Dec/2025 15:48:47] "GET /post HTTP/1.1" 200 -
+2025-12-18 15:48:47,689 127.0.0.1 - - [18/Dec/2025 15:48:47] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 15:48:47,909 127.0.0.1 - - [18/Dec/2025 15:48:47] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 15:48:47,971 127.0.0.1 - - [18/Dec/2025 15:48:47] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 16:04:54,904 127.0.0.1 - - [18/Dec/2025 16:04:54] "GET /post/create HTTP/1.1" 200 -
+2025-12-18 16:04:54,915 127.0.0.1 - - [18/Dec/2025 16:04:54] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 16:05:58,223 127.0.0.1 - - [18/Dec/2025 16:05:58] "[32mPOST /post/create HTTP/1.1[0m" 302 -
+2025-12-18 16:05:58,227 127.0.0.1 - - [18/Dec/2025 16:05:58] "GET /post HTTP/1.1" 200 -
+2025-12-18 16:05:58,470 127.0.0.1 - - [18/Dec/2025 16:05:58] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 16:05:58,549 127.0.0.1 - - [18/Dec/2025 16:05:58] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 16:05:58,549 127.0.0.1 - - [18/Dec/2025 16:05:58] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 16:06:31,096 127.0.0.1 - - [18/Dec/2025 16:06:31] "GET /post/5 HTTP/1.1" 200 -
+2025-12-18 16:06:31,140 127.0.0.1 - - [18/Dec/2025 16:06:31] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 16:06:43,577 127.0.0.1 - - [18/Dec/2025 16:06:43] "GET /post/5/update HTTP/1.1" 200 -
+2025-12-18 16:06:43,889 127.0.0.1 - - [18/Dec/2025 16:06:43] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 16:06:57,071 127.0.0.1 - - [18/Dec/2025 16:06:57] "[32mPOST /post/5/update HTTP/1.1[0m" 302 -
+2025-12-18 16:06:57,074 127.0.0.1 - - [18/Dec/2025 16:06:57] "GET /post/5 HTTP/1.1" 200 -
+2025-12-18 16:06:57,330 127.0.0.1 - - [18/Dec/2025 16:06:57] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 16:07:35,376 127.0.0.1 - - [18/Dec/2025 16:07:35] "GET /post/5/delete HTTP/1.1" 200 -
+2025-12-18 16:07:35,457 127.0.0.1 - - [18/Dec/2025 16:07:35] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 16:08:17,834 127.0.0.1 - - [18/Dec/2025 16:08:17] "[32mPOST /post/5/delete HTTP/1.1[0m" 302 -
+2025-12-18 16:08:18,135 127.0.0.1 - - [18/Dec/2025 16:08:18] "GET /post HTTP/1.1" 200 -
+2025-12-18 16:08:18,463 127.0.0.1 - - [18/Dec/2025 16:08:18] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 16:08:18,464 127.0.0.1 - - [18/Dec/2025 16:08:18] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 16:08:18,464 127.0.0.1 - - [18/Dec/2025 16:08:18] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
