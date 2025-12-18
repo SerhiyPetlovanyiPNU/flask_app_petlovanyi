@@ -14,6 +14,16 @@ def admin():
     # редірект на greetings з фіксованими параметрами
     return redirect(url_for("users.greetings", name="Administrator", age=45))
 
+@users_bp.route("/account")
+def account():
+    username = session.get("username")
+    return render_template("users/account.html", username=username)
+
+@users_bp.route("/users")
+def users_list():
+    users = User.query.all()
+    return render_template("users/users.html", users=users, count=len(users))
+
 @users_bp.route("/register", methods=["GET", "POST"])
 def register():
     form = RegistrationForm()
@@ -26,25 +36,39 @@ def register():
         return redirect(url_for("users.login"))
     return render_template("users/register.html", form=form, title="Register")
 
+# @users_bp.route("/login", methods=["GET", "POST"])
+# def login():
+#     from app.forms import LoginForm
+#     form = LoginForm()
+
+#     if form.validate_on_submit():
+#         if form.username.data == "admin" and form.password.data == "1234":
+#             session["user"] = form.username.data
+#             session["last_form"] = form.data
+#             flash(
+#                 f"Вхід успішний. Remember: {form.remember.data}",
+#                 "success"
+#             )
+#             return redirect(url_for("users.profile"))
+
+#         flash("Невірні дані", "danger")
+#         return redirect(url_for("users.login"))
+
+#     return render_template("users/login.html", title="Login", form=form)
+
 @users_bp.route("/login", methods=["GET", "POST"])
 def login():
     from app.forms import LoginForm
     form = LoginForm()
-
     if form.validate_on_submit():
-        if form.username.data == "admin" and form.password.data == "1234":
-            session["user"] = form.username.data
-            session["last_form"] = form.data
-            flash(
-                f"Вхід успішний. Remember: {form.remember.data}",
-                "success"
-            )
-            return redirect(url_for("users.profile"))
-
-        flash("Невірні дані", "danger")
-        return redirect(url_for("users.login"))
-
-    return render_template("users/login.html", title="Login", form=form)
+        user = User.query.filter_by(email=form.email.data).first()
+        if user and bcrypt.check_password_hash(user.password, form.password.data):
+            session["username"] = user.username
+            session["user_id"] = user.id
+            flash("Login successful!", "success")
+            return redirect(url_for("users.account"))
+        flash("Invalid email or password", "danger")
+    return render_template("users/login.html", form=form, title="Login")
 
 @users_bp.route("/profile")
 def profile():

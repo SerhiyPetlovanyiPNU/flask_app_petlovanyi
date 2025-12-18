@@ -51,6 +51,13 @@ class LoginForm(FlaskForm):
 
     remember = BooleanField("Remember me")
 
+class LoginForm(FlaskForm):
+    email = StringField("Email", validators=[DataRequired(), Email()])
+    password = PasswordField("Password", validators=[DataRequired()])
+    remember = SubmitField("Remember Me")  # можна чекбоксом, якщо хочеш
+    submit = SubmitField("Login")
+
+
 
 
 class PostForm(FlaskForm):
