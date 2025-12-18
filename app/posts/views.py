@@ -2,6 +2,7 @@ from flask import render_template, request, redirect, url_for, flash
 from app.extensions import db
 from app.posts import posts_bp
 from app.posts.models import Post
+from app.products.models import Tag
 from app.forms import PostForm
 
 @posts_bp.route("")
@@ -15,6 +16,8 @@ def create():
 
     if form.validate_on_submit():
         post = Post(title=form.title.data.strip(), content=form.content.data.strip(),user_id=form.author_id.data)
+        selected_ids = form.tags.data  # список id
+        post.tags = Tag.query.filter(Tag.id.in_(selected_ids)).all()
         db.session.add(post)
         db.session.commit()
 

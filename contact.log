@@ -47,3 +47,42 @@ NameError: name 'User' is not defined
 2025-12-18 18:37:04,132 127.0.0.1 - - [18/Dec/2025 18:37:04] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
 2025-12-18 18:37:06,963 127.0.0.1 - - [18/Dec/2025 18:37:06] "GET /post/5 HTTP/1.1" 200 -
 2025-12-18 18:37:07,033 127.0.0.1 - - [18/Dec/2025 18:37:07] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:28:54,871 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 19:28:54,871 [33mPress CTRL+C to quit[0m
+2025-12-18 19:28:59,461 127.0.0.1 - - [18/Dec/2025 19:28:59] "GET /post HTTP/1.1" 200 -
+2025-12-18 19:28:59,494 127.0.0.1 - - [18/Dec/2025 19:28:59] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:28:59,711 127.0.0.1 - - [18/Dec/2025 19:28:59] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 19:28:59,774 127.0.0.1 - - [18/Dec/2025 19:28:59] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 19:29:01,800 127.0.0.1 - - [18/Dec/2025 19:29:01] "GET /post/create HTTP/1.1" 200 -
+2025-12-18 19:29:01,856 127.0.0.1 - - [18/Dec/2025 19:29:01] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:29:17,239 127.0.0.1 - - [18/Dec/2025 19:29:17] "POST /post/create HTTP/1.1" 200 -
+2025-12-18 19:29:17,546 127.0.0.1 - - [18/Dec/2025 19:29:17] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:29:23,217 127.0.0.1 - - [18/Dec/2025 19:29:23] "[32mPOST /post/create HTTP/1.1[0m" 302 -
+2025-12-18 19:29:23,219 127.0.0.1 - - [18/Dec/2025 19:29:23] "GET /post HTTP/1.1" 200 -
+2025-12-18 19:29:23,473 127.0.0.1 - - [18/Dec/2025 19:29:23] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:29:23,536 127.0.0.1 - - [18/Dec/2025 19:29:23] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 19:29:23,536 127.0.0.1 - - [18/Dec/2025 19:29:23] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 19:30:48,723 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 19:30:48,723 [33mPress CTRL+C to quit[0m
+2025-12-18 19:30:52,991 127.0.0.1 - - [18/Dec/2025 19:30:52] "GET /post/6 HTTP/1.1" 200 -
+2025-12-18 19:30:53,056 127.0.0.1 - - [18/Dec/2025 19:30:53] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:30:56,080 127.0.0.1 - - [18/Dec/2025 19:30:56] "GET /post HTTP/1.1" 200 -
+2025-12-18 19:30:56,393 127.0.0.1 - - [18/Dec/2025 19:30:56] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:30:56,393 127.0.0.1 - - [18/Dec/2025 19:30:56] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 19:30:56,393 127.0.0.1 - - [18/Dec/2025 19:30:56] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 19:30:57,831 127.0.0.1 - - [18/Dec/2025 19:30:57] "GET /post/6 HTTP/1.1" 200 -
+2025-12-18 19:30:57,876 127.0.0.1 - - [18/Dec/2025 19:30:57] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:31:01,755 127.0.0.1 - - [18/Dec/2025 19:31:01] "GET /post HTTP/1.1" 200 -
+2025-12-18 19:31:02,069 127.0.0.1 - - [18/Dec/2025 19:31:02] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:31:02,069 127.0.0.1 - - [18/Dec/2025 19:31:02] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 19:31:02,070 127.0.0.1 - - [18/Dec/2025 19:31:02] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 19:31:03,198 127.0.0.1 - - [18/Dec/2025 19:31:03] "GET /post/5 HTTP/1.1" 200 -
+2025-12-18 19:31:03,257 127.0.0.1 - - [18/Dec/2025 19:31:03] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:31:04,425 127.0.0.1 - - [18/Dec/2025 19:31:04] "GET /post HTTP/1.1" 200 -
+2025-12-18 19:31:04,727 127.0.0.1 - - [18/Dec/2025 19:31:04] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 19:31:04,744 127.0.0.1 - - [18/Dec/2025 19:31:04] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 19:31:04,744 127.0.0.1 - - [18/Dec/2025 19:31:04] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 19:31:07,096 127.0.0.1 - - [18/Dec/2025 19:31:07] "GET /post/6 HTTP/1.1" 200 -
+2025-12-18 19:31:07,172 127.0.0.1 - - [18/Dec/2025 19:31:07] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -

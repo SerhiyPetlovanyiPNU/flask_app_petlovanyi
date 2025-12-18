@@ -4,7 +4,8 @@ from wtforms import (
     BooleanField, SelectField
 )
 from wtforms.validators import DataRequired, Email, Length, Regexp
-
+from wtforms import SelectMultipleField
+from app.products.models import Tag
 
 
 class ContactForm(FlaskForm):
@@ -56,9 +57,11 @@ class PostForm(FlaskForm):
     title = StringField("Title", validators=[DataRequired(), Length(min=3, max=200)])
     content = TextAreaField("Content", validators=[DataRequired(), Length(min=5)])
     author_id = SelectField("Author", coerce=int, validators=[DataRequired()])
+    tags = SelectMultipleField("Tags", coerce=int)
     
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         from app.users.models import User
         self.author_id.choices = [(u.id, u.username) for u in User.query.order_by(User.id)]
+        self.tags.choices = [(t.id, t.name) for t in Tag.query.order_by(Tag.name)]
 
