@@ -1,6 +1,8 @@
 from flask import render_template, request, redirect, url_for, flash, session, make_response
 from app.users import users_bp
-from app.forms import LoginForm
+from app.extensions import db, bcrypt
+from app.users.models import User
+from app.forms import RegistrationForm
 
 @users_bp.route("/hi/<name>")
 def greetings(name):
@@ -12,8 +14,21 @@ def admin():
     # редірект на greetings з фіксованими параметрами
     return redirect(url_for("users.greetings", name="Administrator", age=45))
 
+@users_bp.route("/register", methods=["GET", "POST"])
+def register():
+    form = RegistrationForm()
+    if form.validate_on_submit():
+        hashed = bcrypt.generate_password_hash(form.password.data).decode("utf-8")
+        user = User(username=form.username.data, email=form.email.data, password=hashed)
+        db.session.add(user)
+        db.session.commit()
+        flash("Registration successful. Please login.", "success")
+        return redirect(url_for("users.login"))
+    return render_template("users/register.html", form=form, title="Register")
+
 @users_bp.route("/login", methods=["GET", "POST"])
 def login():
+    from app.forms import LoginForm
     form = LoginForm()
 
     if form.validate_on_submit():

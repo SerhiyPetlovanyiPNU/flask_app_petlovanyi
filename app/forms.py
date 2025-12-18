@@ -1,9 +1,9 @@
 from flask_wtf import FlaskForm
 from wtforms import (
     StringField, TextAreaField, PasswordField,
-    BooleanField, SelectField
+    BooleanField, SelectField, SubmitField
 )
-from wtforms.validators import DataRequired, Email, Length, Regexp
+from wtforms.validators import DataRequired, Email, Length, Regexp,EqualTo, ValidationError, Regexp
 from wtforms import SelectMultipleField
 from app.products.models import Tag
 
@@ -64,4 +64,29 @@ class PostForm(FlaskForm):
         from app.users.models import User
         self.author_id.choices = [(u.id, u.username) for u in User.query.order_by(User.id)]
         self.tags.choices = [(t.id, t.name) for t in Tag.query.order_by(Tag.name)]
+
+
+
+class RegistrationForm(FlaskForm):
+    username = StringField("Username", validators=[
+        DataRequired(),
+        Length(min=4, max=14),
+        Regexp(r"^[A-Za-z][A-Za-z0-9_.]*$", message="Only letters, numbers, _ and .")
+    ])
+    email = StringField("Email", validators=[DataRequired(), Email()])
+    password = PasswordField("Password", validators=[DataRequired(), Length(min=6)])
+    confirm_password = PasswordField("Confirm Password", validators=[
+        DataRequired(), EqualTo("password")
+    ])
+    submit = SubmitField("Register")
+
+    def validate_email(self, field):
+        from app.users.models import User
+        if User.query.filter_by(email=field.data).first():
+            raise ValidationError("Email already registered.")
+
+    def validate_username(self, field):
+        from app.users.models import User
+        if User.query.filter_by(username=field.data).first():
+            raise ValidationError("Username already taken.")
 

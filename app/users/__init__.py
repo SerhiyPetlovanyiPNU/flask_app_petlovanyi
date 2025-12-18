@@ -7,4 +7,3 @@ users_bp = Blueprint(
     template_folder="templates"
 )
 
-from app.users import views
