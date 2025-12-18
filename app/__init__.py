@@ -36,4 +36,8 @@ def create_app(config_name: str = "development"):
     from app.products import products_bp
     app.register_blueprint(products_bp)
 
+    from app.posts import posts_bp
+    app.register_blueprint(posts_bp)
+
+
     return app
