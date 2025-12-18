@@ -131,3 +131,6 @@ jinja2.exceptions.UndefinedError: 'form' is undefined
 2025-12-18 16:08:18,463 127.0.0.1 - - [18/Dec/2025 16:08:18] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
 2025-12-18 16:08:18,464 127.0.0.1 - - [18/Dec/2025 16:08:18] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
 2025-12-18 16:08:18,464 127.0.0.1 - - [18/Dec/2025 16:08:18] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 16:23:21,785 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 16:23:21,785 [33mPress CTRL+C to quit[0m
