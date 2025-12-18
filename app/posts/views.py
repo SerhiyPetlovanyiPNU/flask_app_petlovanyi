@@ -14,7 +14,7 @@ def create():
     form = PostForm()
 
     if form.validate_on_submit():
-        post = Post(title=form.title.data.strip(), content=form.content.data.strip())
+        post = Post(title=form.title.data.strip(), content=form.content.data.strip(),user_id=form.author_id.data)
         db.session.add(post)
         db.session.commit()
 

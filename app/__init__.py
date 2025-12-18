@@ -41,4 +41,6 @@ def create_app(config_name: str = "development"):
 
     from app.posts import models
     from app.products import models
+    from app.users import models as user_models
+
     return app

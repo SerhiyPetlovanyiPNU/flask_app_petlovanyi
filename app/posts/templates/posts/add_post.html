@@ -9,6 +9,10 @@
 
   {{ render_field(form.title) }}
   {{ render_field(form.content) }}
+  <div class="mb-3">
+    {{ form.author_id.label }}
+    {{ form.author_id(class="form-select") }}
+  </div>
 
   <button class="btn btn-success">Save</button>
   <a class="btn btn-secondary" href="{{ url_for('posts.index') }}">Back</a>

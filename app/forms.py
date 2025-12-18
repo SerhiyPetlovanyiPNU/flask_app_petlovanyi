@@ -6,6 +6,7 @@ from wtforms import (
 from wtforms.validators import DataRequired, Email, Length, Regexp
 
 
+
 class ContactForm(FlaskForm):
     name = StringField(
         "Name",
@@ -54,3 +55,10 @@ class LoginForm(FlaskForm):
 class PostForm(FlaskForm):
     title = StringField("Title", validators=[DataRequired(), Length(min=3, max=200)])
     content = TextAreaField("Content", validators=[DataRequired(), Length(min=5)])
+    author_id = SelectField("Author", coerce=int, validators=[DataRequired()])
+    
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        from app.users.models import User
+        self.author_id.choices = [(u.id, u.username) for u in User.query.order_by(User.id)]
+
