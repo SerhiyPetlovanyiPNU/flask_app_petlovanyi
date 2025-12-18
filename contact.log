@@ -139,3 +139,14 @@
 2025-12-16 14:09:52,741 127.0.0.1 - - [16/Dec/2025 14:09:52] "[32mGET /users/logout HTTP/1.1[0m" 302 -
 2025-12-16 14:09:53,046 127.0.0.1 - - [16/Dec/2025 14:09:53] "GET /users/login HTTP/1.1" 200 -
 2025-12-16 14:09:53,359 127.0.0.1 - - [16/Dec/2025 14:09:53] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 11:44:52,572 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 11:44:52,578 [33mPress CTRL+C to quit[0m
+2025-12-18 11:45:09,877 127.0.0.1 - - [18/Dec/2025 11:45:09] "GET / HTTP/1.1" 200 -
+2025-12-18 11:45:10,229 127.0.0.1 - - [18/Dec/2025 11:45:10] "GET /static/images/photo.png HTTP/1.1" 200 -
+2025-12-18 11:45:10,229 127.0.0.1 - - [18/Dec/2025 11:45:10] "GET /static/css/styles.css HTTP/1.1" 200 -
+2025-12-18 11:45:10,455 127.0.0.1 - - [18/Dec/2025 11:45:10] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-18 11:45:15,312 127.0.0.1 - - [18/Dec/2025 11:45:15] "[33mGET /fsdfsdf HTTP/1.1[0m" 404 -
+2025-12-18 11:45:15,621 127.0.0.1 - - [18/Dec/2025 11:45:15] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:17:34,965 127.0.0.1 - - [18/Dec/2025 12:17:34] "GET /users/login HTTP/1.1" 200 -
+2025-12-18 12:17:35,015 127.0.0.1 - - [18/Dec/2025 12:17:35] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
