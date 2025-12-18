@@ -390,3 +390,13 @@ sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such table: posts
 FROM posts ORDER BY posts.created_at DESC]
 (Background on this error at: https://sqlalche.me/e/20/e3q8)
 2025-12-18 12:23:05,381 127.0.0.1 - - [18/Dec/2025 12:23:05] "[35m[1mGET /posts/ HTTP/1.1[0m" 500 -
+2025-12-18 12:28:14,103 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 12:28:14,103 [33mPress CTRL+C to quit[0m
+2025-12-18 12:28:20,614 127.0.0.1 - - [18/Dec/2025 12:28:20] "GET /posts/ HTTP/1.1" 200 -
+2025-12-18 12:28:20,644 127.0.0.1 - - [18/Dec/2025 12:28:20] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:28:34,272 127.0.0.1 - - [18/Dec/2025 12:28:34] "GET /posts/create HTTP/1.1" 200 -
+2025-12-18 12:28:34,575 127.0.0.1 - - [18/Dec/2025 12:28:34] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:28:42,431 127.0.0.1 - - [18/Dec/2025 12:28:42] "[32mPOST /posts/create HTTP/1.1[0m" 302 -
+2025-12-18 12:28:42,434 127.0.0.1 - - [18/Dec/2025 12:28:42] "GET /posts/ HTTP/1.1" 200 -
+2025-12-18 12:28:42,666 127.0.0.1 - - [18/Dec/2025 12:28:42] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
