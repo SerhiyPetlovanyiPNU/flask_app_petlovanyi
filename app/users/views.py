@@ -3,6 +3,7 @@ from app.users import users_bp
 from app.extensions import db, bcrypt
 from app.users.models import User
 from app.forms import RegistrationForm
+from flask_login import login_required, current_user
 
 @users_bp.route("/hi/<name>")
 def greetings(name):
@@ -14,15 +15,30 @@ def admin():
     # редірект на greetings з фіксованими параметрами
     return redirect(url_for("users.greetings", name="Administrator", age=45))
 
+# @users_bp.route("/account")
+# def account():
+#     username = session.get("username")
+#     return render_template("users/account.html", username=username)
+
+
+
 @users_bp.route("/account")
+@login_required
 def account():
-    username = session.get("username")
-    return render_template("users/account.html", username=username)
+    return render_template("users/account.html", user=current_user)
+
+
+# @users_bp.route("/users")
+# def users_list():
+#     users = User.query.all()
+#     return render_template("users/users.html", users=users, count=len(users))
 
 @users_bp.route("/users")
+@login_required
 def users_list():
     users = User.query.all()
     return render_template("users/users.html", users=users, count=len(users))
+
 
 @users_bp.route("/register", methods=["GET", "POST"])
 def register():
@@ -36,19 +52,37 @@ def register():
         return redirect(url_for("users.login"))
     return render_template("users/register.html", form=form, title="Register")
 
+# @users_bp.route("/login", methods=["GET", "POST"])
+# def login():
+#     from app.forms import LoginForm
+#     form = LoginForm()
+#     if form.validate_on_submit():
+#         user = User.query.filter_by(email=form.email.data).first()
+#         if user and bcrypt.check_password_hash(user.password, form.password.data):
+#             session["username"] = user.username
+#             session["user_id"] = user.id
+#             flash("Login successful!", "success")
+#             return redirect(url_for("users.account"))
+#         flash("Invalid email or password", "danger")
+#     return render_template("users/login.html", form=form, title="Login")
+
+from flask_login import login_user, current_user
+
 @users_bp.route("/login", methods=["GET", "POST"])
 def login():
+    if current_user.is_authenticated:
+        return redirect(url_for("users.account"))
     from app.forms import LoginForm
     form = LoginForm()
     if form.validate_on_submit():
         user = User.query.filter_by(email=form.email.data).first()
         if user and bcrypt.check_password_hash(user.password, form.password.data):
-            session["username"] = user.username
-            session["user_id"] = user.id
+            login_user(user)  # зберігає user.id в сесії
             flash("Login successful!", "success")
             return redirect(url_for("users.account"))
         flash("Invalid email or password", "danger")
     return render_template("users/login.html", form=form, title="Login")
+
 
 @users_bp.route("/profile")
 def profile():
@@ -61,11 +95,20 @@ def profile():
 
     return render_template("users/profile.html", title="Profile", user=user, cookies=cookies  )
 
+# @users_bp.route("/logout")
+# def logout():
+#     session.pop("user", None)
+#     flash("Ви вийшли з системи", "info")
+#     return redirect(url_for("users.login"))
+from flask_login import logout_user, login_required
+
 @users_bp.route("/logout")
+@login_required
 def logout():
-    session.pop("user", None)
-    flash("Ви вийшли з системи", "info")
+    logout_user()
+    flash("You have successfully logged out.", "info")
     return redirect(url_for("users.login"))
+
 
 @users_bp.route("/add-cookie", methods=["POST"])
 def add_cookie():

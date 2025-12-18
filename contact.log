@@ -1,108 +1,73 @@
-2025-12-18 21:16:07,165 127.0.0.1 - - [18/Dec/2025 21:16:07] "GET / HTTP/1.1" 200 -
-2025-12-18 21:16:07,487 127.0.0.1 - - [18/Dec/2025 21:16:07] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:16:07,488 127.0.0.1 - - [18/Dec/2025 21:16:07] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-18 21:16:13,096 127.0.0.1 - - [18/Dec/2025 21:16:13] "GET /users/register HTTP/1.1" 200 -
-2025-12-18 21:16:13,398 127.0.0.1 - - [18/Dec/2025 21:16:13] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:16:32,116 127.0.0.1 - - [18/Dec/2025 21:16:32] "[32mPOST /users/register HTTP/1.1[0m" 302 -
-2025-12-18 21:16:32,118 127.0.0.1 - - [18/Dec/2025 21:16:32] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 21:16:32,181 127.0.0.1 - - [18/Dec/2025 21:16:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:16:45,584 Exception on /users/login [POST]
-Traceback (most recent call last):
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
-    response = self.full_dispatch_request()
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
-    rv = self.handle_user_exception(e)
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 917, in full_dispatch_request
-    rv = self.dispatch_request()
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 902, in dispatch_request
-    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-  File "C:\Projects\labs\flask_app_petlovanyi\app\users\views.py", line 59, in login
-    return redirect(url_for("users.account"))
-                    ~~~~~~~^^^^^^^^^^^^^^^^^
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\helpers.py", line 239, in url_for
-    return current_app.url_for(
-           ~~~~~~~~~~~~~~~~~~~^
-        endpoint,
-        ^^^^^^^^^
-    ...<4 lines>...
-        **values,
-        ^^^^^^^^^
-    )
-    ^
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 1121, in url_for
-    return self.handle_url_build_error(error, endpoint, values)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Projects\labs\.venv\Lib\site-packages\flask\app.py", line 1110, in url_for
-    rv = url_adapter.build(  # type: ignore[union-attr]
-        endpoint,
-    ...<3 lines>...
-        force_external=_external,
-    )
-  File "C:\Projects\labs\.venv\Lib\site-packages\werkzeug\routing\map.py", line 924, in build
-    raise BuildError(endpoint, values, method, self)
-werkzeug.routing.exceptions.BuildError: Could not build url for endpoint 'users.account'. Did you mean 'users.logout' instead?
-2025-12-18 21:16:45,585 127.0.0.1 - - [18/Dec/2025 21:16:45] "[35m[1mPOST /users/login HTTP/1.1[0m" 500 -
-2025-12-18 21:20:10,439 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2025-12-18 22:23:12,261 127.0.0.1 - - [18/Dec/2025 22:23:12] "GET /resume HTTP/1.1" 200 -
+2025-12-18 22:23:12,569 127.0.0.1 - - [18/Dec/2025 22:23:12] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:12,573 127.0.0.1 - - [18/Dec/2025 22:23:12] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
+2025-12-18 22:23:13,776 127.0.0.1 - - [18/Dec/2025 22:23:13] "GET /contact HTTP/1.1" 200 -
+2025-12-18 22:23:13,868 127.0.0.1 - - [18/Dec/2025 22:23:13] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:15,232 127.0.0.1 - - [18/Dec/2025 22:23:15] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:23:15,537 127.0.0.1 - - [18/Dec/2025 22:23:15] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:23:15,865 127.0.0.1 - - [18/Dec/2025 22:23:15] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:21,058 127.0.0.1 - - [18/Dec/2025 22:23:21] "GET /users/register HTTP/1.1" 200 -
+2025-12-18 22:23:21,360 127.0.0.1 - - [18/Dec/2025 22:23:21] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:22,551 127.0.0.1 - - [18/Dec/2025 22:23:22] "[32mGET /users/profile HTTP/1.1[0m" 302 -
+2025-12-18 22:23:22,646 127.0.0.1 - - [18/Dec/2025 22:23:22] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:23:22,822 127.0.0.1 - - [18/Dec/2025 22:23:22] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:23:22,964 127.0.0.1 - - [18/Dec/2025 22:23:22] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:24,336 127.0.0.1 - - [18/Dec/2025 22:23:24] "GET /post HTTP/1.1" 200 -
+2025-12-18 22:23:24,648 127.0.0.1 - - [18/Dec/2025 22:23:24] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:24,648 127.0.0.1 - - [18/Dec/2025 22:23:24] "[36mGET /post/static/css/posts.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:24,648 127.0.0.1 - - [18/Dec/2025 22:23:24] "[36mGET /post/static/img/default.jpg HTTP/1.1[0m" 304 -
+2025-12-18 22:23:28,250 127.0.0.1 - - [18/Dec/2025 22:23:28] "GET / HTTP/1.1" 200 -
+2025-12-18 22:23:28,518 127.0.0.1 - - [18/Dec/2025 22:23:28] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:28,563 127.0.0.1 - - [18/Dec/2025 22:23:28] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
+2025-12-18 22:23:35,978 127.0.0.1 - - [18/Dec/2025 22:23:35] "GET /users/users HTTP/1.1" 200 -
+2025-12-18 22:23:36,320 127.0.0.1 - - [18/Dec/2025 22:23:36] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:23:38,595 127.0.0.1 - - [18/Dec/2025 22:23:38] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:23:38,911 127.0.0.1 - - [18/Dec/2025 22:23:38] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:23:39,222 127.0.0.1 - - [18/Dec/2025 22:23:39] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:28,474 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on http://127.0.0.1:8080
-2025-12-18 21:20:10,439 [33mPress CTRL+C to quit[0m
-2025-12-18 21:20:15,805 127.0.0.1 - - [18/Dec/2025 21:20:15] "GET / HTTP/1.1" 200 -
-2025-12-18 21:20:16,186 127.0.0.1 - - [18/Dec/2025 21:20:16] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:20:16,186 127.0.0.1 - - [18/Dec/2025 21:20:16] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-18 21:20:17,382 127.0.0.1 - - [18/Dec/2025 21:20:17] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 21:20:17,690 127.0.0.1 - - [18/Dec/2025 21:20:17] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:20:24,733 127.0.0.1 - - [18/Dec/2025 21:20:24] "[32mPOST /users/login HTTP/1.1[0m" 302 -
-2025-12-18 21:20:24,736 127.0.0.1 - - [18/Dec/2025 21:20:24] "GET /users/account HTTP/1.1" 200 -
-2025-12-18 21:21:36,280 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:8080
-2025-12-18 21:21:36,281 [33mPress CTRL+C to quit[0m
-2025-12-18 21:21:43,026 127.0.0.1 - - [18/Dec/2025 21:21:43] "GET / HTTP/1.1" 200 -
-2025-12-18 21:21:43,302 127.0.0.1 - - [18/Dec/2025 21:21:43] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:21:43,344 127.0.0.1 - - [18/Dec/2025 21:21:43] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-18 21:21:45,310 127.0.0.1 - - [18/Dec/2025 21:21:45] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 21:21:45,611 127.0.0.1 - - [18/Dec/2025 21:21:45] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:21:51,887 127.0.0.1 - - [18/Dec/2025 21:21:51] "[32mPOST /users/login HTTP/1.1[0m" 302 -
-2025-12-18 21:21:51,891 127.0.0.1 - - [18/Dec/2025 21:21:51] "GET /users/account HTTP/1.1" 200 -
-2025-12-18 21:21:51,956 127.0.0.1 - - [18/Dec/2025 21:21:51] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:22:03,170 127.0.0.1 - - [18/Dec/2025 21:22:03] "GET /users/users HTTP/1.1" 200 -
-2025-12-18 21:22:03,180 127.0.0.1 - - [18/Dec/2025 21:22:03] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:22:10,648 127.0.0.1 - - [18/Dec/2025 21:22:10] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 21:22:10,961 127.0.0.1 - - [18/Dec/2025 21:22:10] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:22:14,450 127.0.0.1 - - [18/Dec/2025 21:22:14] "GET /users/register HTTP/1.1" 200 -
-2025-12-18 21:22:14,492 127.0.0.1 - - [18/Dec/2025 21:22:14] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:22:42,976 127.0.0.1 - - [18/Dec/2025 21:22:42] "[32mPOST /users/register HTTP/1.1[0m" 302 -
-2025-12-18 21:22:43,111 127.0.0.1 - - [18/Dec/2025 21:22:43] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 21:22:43,425 127.0.0.1 - - [18/Dec/2025 21:22:43] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:23:11,258 127.0.0.1 - - [18/Dec/2025 21:23:11] "[32mPOST /users/login HTTP/1.1[0m" 302 -
-2025-12-18 21:23:11,398 127.0.0.1 - - [18/Dec/2025 21:23:11] "GET /users/account HTTP/1.1" 200 -
-2025-12-18 21:23:11,728 127.0.0.1 - - [18/Dec/2025 21:23:11] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 21:23:29,372 127.0.0.1 - - [18/Dec/2025 21:23:29] "GET /users/users HTTP/1.1" 200 -
-2025-12-18 21:23:29,681 127.0.0.1 - - [18/Dec/2025 21:23:29] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:01:44,456 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:8080
-2025-12-18 22:01:44,456 [33mPress CTRL+C to quit[0m
-2025-12-18 22:01:51,232 127.0.0.1 - - [18/Dec/2025 22:01:51] "GET / HTTP/1.1" 200 -
-2025-12-18 22:01:51,515 127.0.0.1 - - [18/Dec/2025 22:01:51] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:01:51,539 127.0.0.1 - - [18/Dec/2025 22:01:51] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-18 22:01:53,735 127.0.0.1 - - [18/Dec/2025 22:01:53] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 22:01:54,046 127.0.0.1 - - [18/Dec/2025 22:01:54] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:01:57,761 127.0.0.1 - - [18/Dec/2025 22:01:57] "GET /users/register HTTP/1.1" 200 -
-2025-12-18 22:01:58,083 127.0.0.1 - - [18/Dec/2025 22:01:58] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:02:01,407 127.0.0.1 - - [18/Dec/2025 22:02:01] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 22:02:01,718 127.0.0.1 - - [18/Dec/2025 22:02:01] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:02:07,110 127.0.0.1 - - [18/Dec/2025 22:02:07] "[32mPOST /users/login HTTP/1.1[0m" 302 -
-2025-12-18 22:02:07,417 127.0.0.1 - - [18/Dec/2025 22:02:07] "GET /users/account HTTP/1.1" 200 -
-2025-12-18 22:02:07,685 127.0.0.1 - - [18/Dec/2025 22:02:07] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:02:12,290 127.0.0.1 - - [18/Dec/2025 22:02:12] "GET /users/users HTTP/1.1" 200 -
-2025-12-18 22:02:12,611 127.0.0.1 - - [18/Dec/2025 22:02:12] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:18:43,452 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
- * Running on http://127.0.0.1:8080
-2025-12-18 22:18:43,452 [33mPress CTRL+C to quit[0m
-2025-12-18 22:18:49,359 127.0.0.1 - - [18/Dec/2025 22:18:49] "GET / HTTP/1.1" 200 -
-2025-12-18 22:18:49,634 127.0.0.1 - - [18/Dec/2025 22:18:49] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:18:49,686 127.0.0.1 - - [18/Dec/2025 22:18:49] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
-2025-12-18 22:18:50,906 127.0.0.1 - - [18/Dec/2025 22:18:50] "GET /users/login HTTP/1.1" 200 -
-2025-12-18 22:18:51,207 127.0.0.1 - - [18/Dec/2025 22:18:51] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
-2025-12-18 22:18:57,662 127.0.0.1 - - [18/Dec/2025 22:18:57] "[32mPOST /users/login HTTP/1.1[0m" 302 -
-2025-12-18 22:18:57,666 127.0.0.1 - - [18/Dec/2025 22:18:57] "GET /users/account HTTP/1.1" 200 -
-2025-12-18 22:18:57,729 127.0.0.1 - - [18/Dec/2025 22:18:57] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:28,474 [33mPress CTRL+C to quit[0m
+2025-12-18 22:24:31,333 127.0.0.1 - - [18/Dec/2025 22:24:31] "[32mGET /users/profile HTTP/1.1[0m" 302 -
+2025-12-18 22:24:31,423 127.0.0.1 - - [18/Dec/2025 22:24:31] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:24:31,608 127.0.0.1 - - [18/Dec/2025 22:24:31] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:24:31,763 127.0.0.1 - - [18/Dec/2025 22:24:31] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:35,937 127.0.0.1 - - [18/Dec/2025 22:24:35] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:24:36,248 127.0.0.1 - - [18/Dec/2025 22:24:36] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:24:36,573 127.0.0.1 - - [18/Dec/2025 22:24:36] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:38,507 127.0.0.1 - - [18/Dec/2025 22:24:38] "[32mGET /users/profile HTTP/1.1[0m" 302 -
+2025-12-18 22:24:38,811 127.0.0.1 - - [18/Dec/2025 22:24:38] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:24:39,122 127.0.0.1 - - [18/Dec/2025 22:24:39] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:24:39,388 127.0.0.1 - - [18/Dec/2025 22:24:39] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:40,519 127.0.0.1 - - [18/Dec/2025 22:24:40] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:24:40,828 127.0.0.1 - - [18/Dec/2025 22:24:40] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:24:41,161 127.0.0.1 - - [18/Dec/2025 22:24:41] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:42,213 127.0.0.1 - - [18/Dec/2025 22:24:42] "GET /users/register HTTP/1.1" 200 -
+2025-12-18 22:24:42,519 127.0.0.1 - - [18/Dec/2025 22:24:42] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:46,571 127.0.0.1 - - [18/Dec/2025 22:24:46] "GET / HTTP/1.1" 200 -
+2025-12-18 22:24:46,837 127.0.0.1 - - [18/Dec/2025 22:24:46] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:46,896 127.0.0.1 - - [18/Dec/2025 22:24:46] "[36mGET /static/images/photo.png HTTP/1.1[0m" 304 -
+2025-12-18 22:24:48,665 127.0.0.1 - - [18/Dec/2025 22:24:48] "[32mGET /users/profile HTTP/1.1[0m" 302 -
+2025-12-18 22:24:48,972 127.0.0.1 - - [18/Dec/2025 22:24:48] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:24:49,239 127.0.0.1 - - [18/Dec/2025 22:24:49] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:24:49,276 127.0.0.1 - - [18/Dec/2025 22:24:49] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:24:59,648 127.0.0.1 - - [18/Dec/2025 22:24:59] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:24:59,964 127.0.0.1 - - [18/Dec/2025 22:24:59] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:25:00,212 127.0.0.1 - - [18/Dec/2025 22:25:00] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:25:23,181 127.0.0.1 - - [18/Dec/2025 22:25:23] "GET / HTTP/1.1" 200 -
+2025-12-18 22:25:23,445 127.0.0.1 - - [18/Dec/2025 22:25:23] "GET /static/css/styles.css HTTP/1.1" 200 -
+2025-12-18 22:25:23,492 127.0.0.1 - - [18/Dec/2025 22:25:23] "GET /static/images/photo.png HTTP/1.1" 200 -
+2025-12-18 22:25:24,967 127.0.0.1 - - [18/Dec/2025 22:25:24] "GET /users/login HTTP/1.1" 200 -
+2025-12-18 22:25:25,290 127.0.0.1 - - [18/Dec/2025 22:25:25] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:25:37,804 127.0.0.1 - - [18/Dec/2025 22:25:37] "[32mGET /users/account HTTP/1.1[0m" 302 -
+2025-12-18 22:25:38,114 127.0.0.1 - - [18/Dec/2025 22:25:38] "GET /users/login?next=/users/account HTTP/1.1" 200 -
+2025-12-18 22:25:38,378 127.0.0.1 - - [18/Dec/2025 22:25:38] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:25:55,280 127.0.0.1 - - [18/Dec/2025 22:25:55] "[32mGET /users/profile HTTP/1.1[0m" 302 -
+2025-12-18 22:25:55,598 127.0.0.1 - - [18/Dec/2025 22:25:55] "GET /users/login HTTP/1.1" 200 -
+2025-12-18 22:25:55,850 127.0.0.1 - - [18/Dec/2025 22:25:55] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:26:02,099 127.0.0.1 - - [18/Dec/2025 22:26:02] "[32mPOST /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:26:02,405 127.0.0.1 - - [18/Dec/2025 22:26:02] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:26:02,668 127.0.0.1 - - [18/Dec/2025 22:26:02] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 22:26:05,448 127.0.0.1 - - [18/Dec/2025 22:26:05] "[32mGET /users/profile HTTP/1.1[0m" 302 -
+2025-12-18 22:26:05,761 127.0.0.1 - - [18/Dec/2025 22:26:05] "[32mGET /users/login HTTP/1.1[0m" 302 -
+2025-12-18 22:26:06,027 127.0.0.1 - - [18/Dec/2025 22:26:06] "GET /users/account HTTP/1.1" 200 -
+2025-12-18 22:26:06,073 127.0.0.1 - - [18/Dec/2025 22:26:06] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
