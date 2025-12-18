@@ -1,4 +1,19 @@
 {% extends "base.html" %}
 {% block content %}
-<h2>{{ title }}</h2>
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h2>{{ post.title }}</h2>
+  <small class="text-muted">{{ post.created_at }}</small>
+</div>
+
+<p style="white-space: pre-wrap;">{{ post.content }}</p>
+
+<hr>
+
+<div class="d-flex gap-2">
+  <a class="btn btn-secondary" href="{{ url_for('posts.index') }}">Back</a>
+  <a class="btn btn-warning" href="{{ url_for('posts.update', id=post.id) }}">Update</a>
+  <a class="btn btn-danger" href="{{ url_for('posts.delete', id=post.id) }}">Delete</a>
+</div>
+
 {% endblock %}

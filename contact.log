@@ -55,3 +55,36 @@ jinja2.exceptions.UndefinedError: 'form' is undefined
 2025-12-18 12:55:32,729 127.0.0.1 - - [18/Dec/2025 12:55:32] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
 2025-12-18 12:55:37,057 127.0.0.1 - - [18/Dec/2025 12:55:37] "GET /post HTTP/1.1" 200 -
 2025-12-18 12:55:37,118 127.0.0.1 - - [18/Dec/2025 12:55:37] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:59:18,469 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 12:59:18,469 [33mPress CTRL+C to quit[0m
+2025-12-18 12:59:23,045 127.0.0.1 - - [18/Dec/2025 12:59:23] "GET /post HTTP/1.1" 200 -
+2025-12-18 12:59:23,076 127.0.0.1 - - [18/Dec/2025 12:59:23] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 12:59:30,113 127.0.0.1 - - [18/Dec/2025 12:59:30] "GET /post/1 HTTP/1.1" 200 -
+2025-12-18 12:59:30,428 127.0.0.1 - - [18/Dec/2025 12:59:30] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:00:37,100 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2025-12-18 13:00:37,101 [33mPress CTRL+C to quit[0m
+2025-12-18 13:00:41,023 127.0.0.1 - - [18/Dec/2025 13:00:41] "GET /post HTTP/1.1" 200 -
+2025-12-18 13:00:41,303 127.0.0.1 - - [18/Dec/2025 13:00:41] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:00:43,888 127.0.0.1 - - [18/Dec/2025 13:00:43] "GET /post/create HTTP/1.1" 200 -
+2025-12-18 13:00:44,194 127.0.0.1 - - [18/Dec/2025 13:00:44] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:00:55,772 127.0.0.1 - - [18/Dec/2025 13:00:55] "[32mPOST /post/create HTTP/1.1[0m" 302 -
+2025-12-18 13:00:55,775 127.0.0.1 - - [18/Dec/2025 13:00:55] "GET /post HTTP/1.1" 200 -
+2025-12-18 13:00:56,022 127.0.0.1 - - [18/Dec/2025 13:00:56] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:00:59,234 127.0.0.1 - - [18/Dec/2025 13:00:59] "GET /post/4 HTTP/1.1" 200 -
+2025-12-18 13:00:59,308 127.0.0.1 - - [18/Dec/2025 13:00:59] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:01:02,462 127.0.0.1 - - [18/Dec/2025 13:01:02] "GET /post/4/update HTTP/1.1" 200 -
+2025-12-18 13:01:02,779 127.0.0.1 - - [18/Dec/2025 13:01:02] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:01:07,986 127.0.0.1 - - [18/Dec/2025 13:01:07] "[32mPOST /post/4/update HTTP/1.1[0m" 302 -
+2025-12-18 13:01:07,989 127.0.0.1 - - [18/Dec/2025 13:01:07] "GET /post/4 HTTP/1.1" 200 -
+2025-12-18 13:01:08,237 127.0.0.1 - - [18/Dec/2025 13:01:08] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:01:15,398 127.0.0.1 - - [18/Dec/2025 13:01:15] "GET /post HTTP/1.1" 200 -
+2025-12-18 13:01:15,460 127.0.0.1 - - [18/Dec/2025 13:01:15] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:01:17,695 127.0.0.1 - - [18/Dec/2025 13:01:17] "GET /post/3 HTTP/1.1" 200 -
+2025-12-18 13:01:18,011 127.0.0.1 - - [18/Dec/2025 13:01:18] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:01:19,744 127.0.0.1 - - [18/Dec/2025 13:01:19] "GET /post/3/delete HTTP/1.1" 200 -
+2025-12-18 13:01:19,802 127.0.0.1 - - [18/Dec/2025 13:01:19] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
+2025-12-18 13:01:21,019 127.0.0.1 - - [18/Dec/2025 13:01:21] "[32mPOST /post/3/delete HTTP/1.1[0m" 302 -
+2025-12-18 13:01:21,327 127.0.0.1 - - [18/Dec/2025 13:01:21] "GET /post HTTP/1.1" 200 -
+2025-12-18 13:01:21,655 127.0.0.1 - - [18/Dec/2025 13:01:21] "[36mGET /static/css/styles.css HTTP/1.1[0m" 304 -
